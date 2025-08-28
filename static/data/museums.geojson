@@ -1,0 +1,1963 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80.3581, 16.5745] },
+      "properties": {
+        "id": "archeological-museum-amaravati-andhra-pradesh-65b211",
+        "name": "Archeological Museum",
+        "city": "Amaravati",
+        "state": "Andhra Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Archaeological_Museum,_Amaravati"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.82, 14.4254] },
+      "properties": {
+        "id": "bhagwan-mahavir-government-museum-kadapa-andhra-pradesh-cfac09",
+        "name": "Bhagwan Mahavir Government Museum",
+        "city": "Kadapa",
+        "state": "Andhra Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Bhagwan_Mahavir_Government_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80.627712, 16.507762] },
+      "properties": {
+        "id": "bapu-museum-vijayawada-andhra-pradesh-aff73c",
+        "name": "Bapu Museum",
+        "city": "Vijayawada",
+        "state": "Andhra Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Bapu_Museum,_Vijayawada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [83.330174, 17.717354] },
+      "properties": {
+        "id": "ins-kursura-visakhapatnam-andhra-pradesh-95aac5",
+        "name": "INS Kursura",
+        "city": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/INS_Kursura_(S20)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [83.335479, 17.751688] },
+      "properties": {
+        "id": "telugu-samskruthika-niketanam-visakhapatnam-andhra-pradesh-d11c08",
+        "name": "Telugu Samskruthika Niketanam",
+        "city": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Telugu_Samskruthika_Niketanam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [83.333841, 17.720765] },
+      "properties": {
+        "id": "visakha-museum-visakhapatnam-andhra-pradesh-93818a",
+        "name": "Visakha Museum",
+        "city": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Visakha_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [93.625003, 27.102036] },
+      "properties": {
+        "id": "jawaharlal-nehru-museum-itanagar-arunachal-pradesh-3c23d5",
+        "name": "Jawaharlal Nehru Museum",
+        "city": "Itanagar",
+        "state": "Arunachal Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Museum,_Itanagar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [91.8224, 26.1306] },
+      "properties": {
+        "id": "srimanta-sankardev-kalakshetra-guwahati-assam-8d9551",
+        "name": "Srimanta Sankardev Kalakshetra",
+        "city": "Guwahati",
+        "state": "Assam",
+        "wiki": "https://en.wikipedia.org/wiki/Srimanta_Sankardev_Kalakshetra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [91.751904, 26.185335] },
+      "properties": {
+        "id": "assam-state-museum-guwahati-assam-4e6358",
+        "name": "Assam State Museum",
+        "city": "Guwahati",
+        "state": "Assam",
+        "wiki": "https://en.wikipedia.org/wiki/Assam_State_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [92.040792, 26.25885] },
+      "properties": {
+        "id": "mayong-central-museum-and-emporium-morigoan-district-assam-3739e6",
+        "name": "Mayong Central Museum and Emporium",
+        "city": "Morigoan District",
+        "state": "Assam",
+        "wiki": "https://en.wikipedia.org/wiki/Mayong_(Assam)#Tourism"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [85.1399857, 25.6129408] },
+      "properties": {
+        "id": "bhartiya-nritya-kala-mandir-patna-bihar-620820",
+        "name": "Bhartiya Nritya Kala Mandir",
+        "city": "Patna",
+        "state": "Bihar",
+        "wiki": "https://en.wikipedia.org/wiki/Bhartiya_Nritya_Kala_Mandir"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [85.120992, 25.60807] },
+      "properties": {
+        "id": "bihar-museum-patna-bihar-a09ce2",
+        "name": "Bihar Museum",
+        "city": "Patna",
+        "state": "Bihar",
+        "wiki": "https://en.wikipedia.org/wiki/Bihar_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [85.229547, 25.598591] },
+      "properties": {
+        "id": "jalan-museum-patna-bihar-c1bff7",
+        "name": "Jalan Museum",
+        "city": "Patna",
+        "state": "Bihar",
+        "wiki": "https://en.wikipedia.org/wiki/Jalan_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [85.133056, 25.6125] },
+      "properties": {
+        "id": "patna-museum-patna-bihar-7c2888",
+        "name": "Patna Museum",
+        "city": "Patna",
+        "state": "Bihar",
+        "wiki": "https://en.wikipedia.org/wiki/Patna_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [85.906389, 26.151944] },
+      "properties": {
+        "id": "chandradhari-museum-darbhanga-bihar-24bf28",
+        "name": "Chandradhari Museum",
+        "city": "Darbhanga",
+        "state": "Bihar",
+        "wiki": "https://en.wikipedia.org/wiki/Chandradhari_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.7875, 30.748889] },
+      "properties": {
+        "id": "government-museum-and-art-gallery-chandigarh-chandigarh-e526a7",
+        "name": "Government Museum and Art Gallery",
+        "city": "Chandigarh",
+        "state": "Chandigarh",
+        "wiki": "https://en.wikipedia.org/wiki/Government_Museum_and_Art_Gallery,_Chandigarh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.941474, 15.264941] },
+      "properties": {
+        "id": "goa-chitra-museum-benaulim-goa-fae924",
+        "name": "Goa Chitra Museum",
+        "city": "Benaulim",
+        "state": "Goa",
+        "wiki": "https://en.wikipedia.org/wiki/Goa_Chitra_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.91086, 15.50314] },
+      "properties": {
+        "id": "archaeological-museum-and-portrait-gallery-panaji-goa-4de4a5",
+        "name": "Archaeological Museum and Portrait Gallery",
+        "city": "Panaji",
+        "state": "Goa",
+        "wiki": "https://en.wikipedia.org/wiki/Archaeological_Museum_and_Portrait_Gallery"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.809075, 15.477427] },
+      "properties": {
+        "id": "goa-science-centre-panaji-goa-352f63",
+        "name": "Goa Science Centre",
+        "city": "Panaji",
+        "state": "Goa",
+        "wiki": "https://en.wikipedia.org/wiki/Goa_Science_Centre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.833072, 15.49314] },
+      "properties": {
+        "id": "goa-state-museum-panaji-goa-77fcd8",
+        "name": "Goa State Museum",
+        "city": "Panaji",
+        "state": "Goa",
+        "wiki": "https://en.wikipedia.org/wiki/Goa_State_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.838789, 15.374914] },
+      "properties": {
+        "id": "naval-aviation-museum-vasco-da-gama-goa-b74b78",
+        "name": "Naval Aviation Museum",
+        "city": "Vasco da Gama",
+        "state": "Goa",
+        "wiki": "https://en.wikipedia.org/wiki/Naval_Aviation_Museum_(India)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.549816, 23.033142] },
+      "properties": {
+        "id": "lalbhai-dalpatbhai-museum-ahmedabad-gujarat-e8a4ef",
+        "name": "Lalbhai Dalpatbhai Museum",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Lalbhai_Dalpatbhai_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.592222, 23.053333] },
+      "properties": {
+        "id": "calico-museum-of-textiles-ahmedabad-gujarat-506a57",
+        "name": "Calico Museum of Textiles",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Calico_Museum_of_Textiles"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.343381, 22.76649] },
+      "properties": {
+        "id": "gandhi-smarak-sangrahalaya-kolkata-west-bengal-f82347",
+        "name": "Gandhi Smarak Sangrahalaya",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Gandhi_Smarak_Sangrahalaya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.591, 23.061] },
+      "properties": {
+        "id": "sardar-vallabhbhai-patel-national-memoria-ahmedabad-gujarat-9f3e2b",
+        "name": "Sardar Vallabhbhai Patel National Memoria",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Sardar_Vallabhbhai_Patel_National_Memorial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.55, 23.055] },
+      "properties": {
+        "id": "swaminarayan-museum-ahmedabad-gujarat-b36dd4",
+        "name": "Swaminarayan Museum",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Swaminarayan_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.569444, 23.013056] },
+      "properties": {
+        "id": "sanskar-kendra-ahmedabad-gujarat-363638",
+        "name": "Sanskar Kendra",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Sanskar_Kendra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.188701, 23.312021] },
+      "properties": {
+        "id": "baroda-museum-picture-gallery-vadodara-gujarat-09ee55",
+        "name": "Baroda Museum & Picture Gallery",
+        "city": "Vadodara",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Baroda_Museum_%26_Picture_Gallery"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [69.6008875, 21.641386] },
+      "properties": {
+        "id": "kirti-mandir-porbandar-gujarat-74c34a",
+        "name": "Kirti Mandir",
+        "city": "Porbandar",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Kirti_Mandir,_Porbandar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [70.801762, 22.300532] },
+      "properties": {
+        "id": "watson-museum-rajkot-gujarat-0beb60",
+        "name": "Watson Museum",
+        "city": "Rajkot",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Watson_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.49633, 23.08008] },
+      "properties": {
+        "id": "gujarat-science-city-ahmedabad-gujarat-f06362",
+        "name": "Gujarat Science City",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Gujarat_Science_City"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [70.804973, 22.297078] },
+      "properties": {
+        "id": "kaba-gandhi-no-delo-rajkot-gujarat-657b50",
+        "name": "Kaba Gandhi No Delo",
+        "city": "Rajkot",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Kaba_Gandhi_No_Delo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.191409, 22.286471] },
+      "properties": {
+        "id": "maharaja-fateh-singh-museum-vadodara-gujarat-392802",
+        "name": "Maharaja Fateh Singh Museum",
+        "city": "Vadodara",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Maharaja_Fateh_Singh_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [69.666389, 23.248611] },
+      "properties": {
+        "id": "kutch-museum-bhuj-gujarat-d7a1e4",
+        "name": "Kutch Museum",
+        "city": "Bhuj",
+        "state": "Gujarat",
+        "wiki": "https://en.wikipedia.org/wiki/Kutch_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [75.720587, 29.166306] },
+      "properties": {
+        "id": "jahaj-kothi-zonal-museum-hisar-haryana-d60d08",
+        "name": "Jahaj Kothi Zonal Museum",
+        "city": "Hisar",
+        "state": "Haryana",
+        "wiki": "https://en.wikipedia.org/wiki/Jahaj_Kothi_Zonal_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.612014, 28.208506] },
+      "properties": {
+        "id": "rewari-railway-heritage-museum-rewari-haryana-0f5a19",
+        "name": "Rewari Railway Heritage Museum",
+        "city": "Rewari",
+        "state": "Haryana",
+        "wiki": "https://en.wikipedia.org/wiki/Rewari_Railway_Heritage_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.837, 29.9657] },
+      "properties": {
+        "id": "dharohar-museum-kurukshetra-haryana-4786ea",
+        "name": "Dharohar Museum",
+        "city": "Kurukshetra",
+        "state": "Haryana",
+        "wiki": "https://en.wikipedia.org/wiki/Dharohar_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.0647, 29.1719] },
+      "properties": {
+        "id": "rakhigarhi-indus-valley-civilisation-museum-hisar-haryana-d96792",
+        "name": "Rakhigarhi Indus Valley Civilisation Museum",
+        "city": "Hisar",
+        "state": "Haryana",
+        "wiki": "https://en.wikipedia.org/wiki/Rakhigarhi_Indus_Valley_Civilisation_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.242253, 30.505416] },
+      "properties": {
+        "id": "suketi-fossil-park-sirmaur-district-himachal-pradesh-212769",
+        "name": "Suketi Fossil Park",
+        "city": "Sirmaur district",
+        "state": "Himachal Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Shivalik_Fossil_Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.325375, 32.226369] },
+      "properties": {
+        "id": "library-of-tibetan-works-and-archives-dharmashala-himachal-pradesh-0917b7",
+        "name": "Library of Tibetan Works and Archives",
+        "city": "Dharmashala",
+        "state": "Himachal Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Library_of_Tibetan_Works_and_Archives"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.123044, 34.56252] },
+      "properties": {
+        "id": "munshi-aziz-bhat-museum-of-central-asian-kargil-jammu-kashmir-f24108",
+        "name": "Munshi Aziz Bhat Museum of Central Asian",
+        "city": "Kargil",
+        "state": "Jammu & Kashmir",
+        "wiki": "https://en.wikipedia.org/wiki/Munshi_Aziz_Bhat_Museum_of_Central_Asian_and_Kargil_Trade_Artifacts"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [74.87, 32.73] },
+      "properties": {
+        "id": "dogra-art-museum-jammu-jammu-kashmir-5e1474",
+        "name": "Dogra Art Museum",
+        "city": "Jammu",
+        "state": "Jammu & Kashmir",
+        "wiki": "https://en.wikipedia.org/wiki/Dogra_Art_Museum,_Jammu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [74.813011, 34.066847] },
+      "properties": {
+        "id": "sps-museum-srinagar-jammu-kashmir-195601",
+        "name": "SPS Museum",
+        "city": "Srinagar",
+        "state": "Jammu & Kashmir",
+        "wiki": "https://en.wikipedia.org/wiki/SPS_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [85.340317, 23.409682] },
+      "properties": {
+        "id": "ranchi-science-centre-ranchi-jharkhand-8c4f00",
+        "name": "Ranchi Science Centre",
+        "city": "Ranchi",
+        "state": "Jharkhand",
+        "wiki": "https://en.wikipedia.org/wiki/Ranchi_Science_Centre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [85.385456, 23.383536] },
+      "properties": {
+        "id": "state-museum-hotwar-ranchi-jharkhand-1dc676",
+        "name": "State Museum Hotwar",
+        "city": "Ranchi",
+        "state": "Jharkhand",
+        "wiki": "https://en.wikipedia.org/wiki/State_Museum_Hotwar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.5958, 12.9747] },
+      "properties": {
+        "id": "government-museum-bengaluru-karnataka-23dac3",
+        "name": "Government Museum",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "wiki": "https://en.wikipedia.org/wiki/Government_Museum,_Bangalore"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.58815, 12.989705] },
+      "properties": {
+        "id": "national-gallery-of-modern-art-bengaluru-karnataka-7963ab",
+        "name": "National Gallery of Modern Art",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "wiki": "https://en.wikipedia.org/wiki/National_Gallery_of_Modern_Art,_Bangalore"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.5964, 12.9751] },
+      "properties": {
+        "id": "visvesvaraya-industrial-and-technological-museum-bengaluru-karnataka-29db9a",
+        "name": "Visvesvaraya Industrial and Technological Museum",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "wiki": "https://en.wikipedia.org/wiki/Visvesvaraya_Industrial_and_Technological_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.580567, 12.989163] },
+      "properties": {
+        "id": "karnataka-chitrakala-parishath-bengaluru-karnataka-969dc0",
+        "name": "Karnataka Chitrakala Parishath",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "wiki": "https://en.wikipedia.org/wiki/Karnataka_Chitrakala_Parishath"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.681386, 12.955431] },
+      "properties": {
+        "id": "hal-aerospace-museum-bengaluru-karnataka-6525d8",
+        "name": "HAL Aerospace Museum",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "wiki": "https://en.wikipedia.org/wiki/HAL_Aerospace_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.595302, 12.974256] },
+      "properties": {
+        "id": "venkatappa-art-gallery-bengaluru-karnataka-252d55",
+        "name": "Venkatappa Art Gallery",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "wiki": "https://en.wikipedia.org/wiki/Venkatappa_Art_Gallery"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [75.382714, 12.951166] },
+      "properties": {
+        "id": "manjusha-museum-dharmasthala-karnataka-3502b7",
+        "name": "Manjusha Museum",
+        "city": "Dharmasthala",
+        "state": "Karnataka",
+        "wiki": "https://en.wikipedia.org/wiki/Manjusha_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.674162, 12.305682] },
+      "properties": {
+        "id": "regional-museum-of-natural-history-mysore-karnataka-281184",
+        "name": "Regional Museum of Natural History",
+        "city": "Mysore",
+        "state": "Karnataka",
+        "wiki": "https://en.wikipedia.org/wiki/Regional_Museum_of_Natural_History_Mysore"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.643323, 12.316362] },
+      "properties": {
+        "id": "railway-museum-mysore-karnataka-8fa985",
+        "name": "Railway Museum",
+        "city": "Mysore",
+        "state": "Karnataka",
+        "wiki": "https://en.wikipedia.org/wiki/Railway_Museum,_Mysore"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.622322, 12.313651] },
+      "properties": {
+        "id": "folk-lore-museum-mysore-karnataka-508a4a",
+        "name": "Folk Lore Museum",
+        "city": "Mysore",
+        "state": "Karnataka",
+        "wiki": "https://en.wikipedia.org/wiki/Folk_Lore_Museum_Mysore"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.2231, 10.4905] },
+      "properties": {
+        "id": "archaeological-museum-thrissur-kerala-de923c",
+        "name": "Archaeological Museum",
+        "city": "Thrissur",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Archaeological_Museum,_Thrissur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.224527, 10.530566] },
+      "properties": {
+        "id": "mural-art-museum-palakkad-kerala-51e8ae",
+        "name": "Mural Art Museum",
+        "city": "Palakkad",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Mural_Art_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.27458, 10.749453] },
+      "properties": {
+        "id": "vallathol-museum-thrissur-district-kerala-d37f17",
+        "name": "Vallathol Museum",
+        "city": "Thrissur District",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Vallathol_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.2409, 10.459135] },
+      "properties": {
+        "id": "vaidyaratnam-ayurveda-museum-ollur-kerala-96c27d",
+        "name": "Vaidyaratnam Ayurveda Museum",
+        "city": "Ollur",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Vaidyaratnam_Ayurveda_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.2396, 9.9249] },
+      "properties": {
+        "id": "indo-portuguese-museum-ernakulam-kerala-3deacf",
+        "name": "Indo-Portuguese Museum",
+        "city": "Ernakulam",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Indo-Portuguese_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.93748, 8.5375] },
+      "properties": {
+        "id": "kerala-soil-museum-parottukonam-kerala-a6e983",
+        "name": "Kerala Soil Museum",
+        "city": "Parottukonam",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Kerala_Soil_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [75.3758, 11.821] },
+      "properties": {
+        "id": "arakkal-museum-kannur-kerala-b0ed66",
+        "name": "Arakkal Museum",
+        "city": "Kannur",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Arakkal_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.250426, 11.300123] },
+      "properties": {
+        "id": "teak-museum-nilambur-kerala-e72b2d",
+        "name": "Teak Museum",
+        "city": "Nilambur",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Teak_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.586157, 8.896463] },
+      "properties": {
+        "id": "8-point-art-cafe-kollam-kerala-b50476",
+        "name": "8 Point Art Cafe",
+        "city": "Kollam",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/8_Point_Art_Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.5938, 8.8845] },
+      "properties": {
+        "id": "sardar-vallabhbhai-patel-police-museum-kollam-kerala-0e1178",
+        "name": "Sardar Vallabhbhai Patel Police Museum",
+        "city": "Kollam",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Sardar_Vallabhbhai_Patel_Police_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [75.778149, 11.292554] },
+      "properties": {
+        "id": "pazhassi-raja-archaeological-museum-kozhikode-kerala-e9077f",
+        "name": "Pazhassi Raja Archaeological Museum",
+        "city": "Kozhikode",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Pazhassi_Raja_Archaeological_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.5086, 9.1503] },
+      "properties": {
+        "id": "krishnapuram-palace-oachira-kerala-211df3",
+        "name": "Krishnapuram Palace",
+        "city": "Oachira",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Krishnapuram_Palace"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [75.873513, 11.294314] },
+      "properties": {
+        "id": "indian-business-museum-kozhikode-kerala-e76d5a",
+        "name": "Indian Business Museum",
+        "city": "Kozhikode",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Indian_Business_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.9551, 8.4703] },
+      "properties": {
+        "id": "napier-museum-thiruvananthapuram-kerala-aebf2a",
+        "name": "Napier Museum",
+        "city": "Thiruvananthapuram",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Napier_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.95381, 8.50818] },
+      "properties": {
+        "id": "kerala-museum-of-history-and-heritage-thiruvananthapuram-kerala-6e742d",
+        "name": "Kerala Museum of History and Heritage",
+        "city": "Thiruvananthapuram",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Keralam_-_Museum_of_History_and_Heritage"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.94607, 8.509978] },
+      "properties": {
+        "id": "kerala-science-and-technology-museum-thiruvananthapuram-kerala-b17396",
+        "name": "Kerala Science and Technology Museum",
+        "city": "Thiruvananthapuram",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Kerala_Science_and_Technology_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.21064, 11.619376] },
+      "properties": {
+        "id": "wayanad-heritage-museum-ambalavayal-kerala-8ceedc",
+        "name": "Wayanad Heritage Museum",
+        "city": "Ambalavayal",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Wayanad_Heritage_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.3646, 9.9141] },
+      "properties": {
+        "id": "hill-palace-kochi-kerala-43b684",
+        "name": "Hill Palace",
+        "city": "Kochi",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Hill_Palace,_Tripunithura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.328827, 9.49918] },
+      "properties": {
+        "id": "revi-karunakaran-memorial-museum-alappuzha-kerala-7880a5",
+        "name": "Revi Karunakaran Memorial Museum",
+        "city": "Alappuzha",
+        "state": "Kerala",
+        "wiki": "https://en.wikipedia.org/wiki/Revi_Karunakaran_Memorial_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [75.879301, 22.705346] },
+      "properties": {
+        "id": "indore-museum-indore-madhya-pradesh-162267",
+        "name": "Indore Museum",
+        "city": "Indore",
+        "state": "Madhya Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Indore_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.3923, 23.247] },
+      "properties": {
+        "id": "bharat-bhavan-bhopal-madhya-pradesh-8cc3a2",
+        "name": "Bharat Bhavan",
+        "city": "Bhopal",
+        "state": "Madhya Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Bharat_Bhavan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.426155, 23.213743] },
+      "properties": {
+        "id": "regional-museum-of-natural-history-bhopal-madhya-pradesh-281184",
+        "name": "Regional Museum of Natural History",
+        "city": "Bhopal",
+        "state": "Madhya Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Regional_Museum_of_Natural_History,_Bhopal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [79.479711, 25.007985] },
+      "properties": {
+        "id": "maharaja-chhatrasal-museum-dhubela-madhya-pradesh-566d57",
+        "name": "Maharaja Chhatrasal Museum",
+        "city": "Dhubela",
+        "state": "Madhya Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Maharaja_Chhatrasal_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.170646, 26.234087] },
+      "properties": {
+        "id": "gujari-mahal-archaeological-museum-gwalior-madhya-pradesh-a95357",
+        "name": "Gujari Mahal Archaeological Museum",
+        "city": "Gwalior",
+        "state": "Madhya Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Gujari_Mahal_Archaeological_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.739616, 23.47941] },
+      "properties": {
+        "id": "sanchi-archaeological-museum-sanshi-madhya-pradesh-a8df69",
+        "name": "Sanchi Archaeological Museum",
+        "city": "Sanshi",
+        "state": "Madhya Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Sanchi_Archaeological_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.816497, 23.519738] },
+      "properties": {
+        "id": "vidisha-museum-vidisha-madhya-pradesh-e537ae",
+        "name": "Vidisha Museum",
+        "city": "Vidisha",
+        "state": "Madhya Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Vidisha_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.834806, 18.979472] },
+      "properties": {
+        "id": "dr-bhau-daji-lad-museum-mumbai-maharashtra-13e022",
+        "name": "Dr. Bhau Daji Lad Museum",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Dr._Bhau_Daji_Lad_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.8313, 18.9258] },
+      "properties": {
+        "id": "national-gallery-of-modern-art-mumbai-maharashtra-7963ab",
+        "name": "National Gallery of Modern Art",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/National_Gallery_of_Modern_Art,_Mumbai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.81137, 18.95993] },
+      "properties": {
+        "id": "mani-bhavan-mumbai-maharashtra-b17643",
+        "name": "Mani Bhavan",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Mani_Bhavan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.832222, 18.926667] },
+      "properties": {
+        "id": "chhatrapati-shivaji-maharaj-vastu-sangrahalaya-mumbai-maharashtra-b5c338",
+        "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_Vastu_Sangrahalaya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.818669, 18.990633] },
+      "properties": {
+        "id": "nehru-science-centre-mumbai-maharashtra-f73057",
+        "name": "Nehru Science Centre",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Nehru_Science_Centre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.828458, 18.928584] },
+      "properties": {
+        "id": "cowasji-jehangir-hall-mumbai-maharashtra-54b155",
+        "name": "Cowasji Jehangir Hall",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Cowasji_Jehangir_Hall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [79.0782, 21.114] },
+      "properties": {
+        "id": "nagpur-central-museum-nagpur-maharashtra-642f70",
+        "name": "Nagpur Central Museum",
+        "city": "Nagpur",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Nagpur_Central_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.840372, 18.93366] },
+      "properties": {
+        "id": "ballard-bunder-gatehouse-mumbai-maharashtra-8c2168",
+        "name": "Ballard Bunder Gatehouse",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Ballard_Bunder_Gatehouse"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.822213, 18.50163] },
+      "properties": {
+        "id": "joshi-s-museum-of-miniature-railway-pune-maharashtra-484d99",
+        "name": "Joshi's Museum of Miniature Railway",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Joshi%27s_Museum_of_Miniature_Railway"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.845379, 18.523779] },
+      "properties": {
+        "id": "mahatma-phule-museum-pune-maharashtra-60149e",
+        "name": "Mahatma Phule Museum",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Mahatma_Phule_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.854444, 18.510833] },
+      "properties": {
+        "id": "raja-dinkar-kelkar-museum-pune-maharashtra-540c62",
+        "name": "Raja Dinkar Kelkar Museum",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Raja_Dinkar_Kelkar_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.824359, 18.967428] },
+      "properties": {
+        "id": "antarang-sex-health-information-art-galle-mumbai-maharashtra-5f6959",
+        "name": "Antarang – Sex Health Information Art Galle",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Antarang_%E2%80%93_Sex_Health_Information_Art_Gallery"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [74.749234, 19.071873] },
+      "properties": {
+        "id": "cavalry-tank-museum-ahmednagar-maharashtra-587327",
+        "name": "Cavalry Tank Museum",
+        "city": "Ahmednagar",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Cavalry_Tank_Museum,_Ahmednagar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.610941, 19.957703] },
+      "properties": {
+        "id": "indian-institute-for-research-in-numismatic-studies-nasik-maharashtra-3d34f7",
+        "name": "Indian Institute for Research in Numismatic Studies",
+        "city": "Nasik",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Indian_Institute_for_Research_in_Numismatic_Studies"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.941883, 18.616124] },
+      "properties": {
+        "id": "chhatrapati-shivaji-maharaj-museum-of-indian-history-pimpri-chinchwad-maharashtra-d87e19",
+        "name": "Chhatrapati Shivaji Maharaj Museum of Indian History",
+        "city": "Pimpri-Chinchwad",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_Museum_of_Indian_History"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [79.094129, 21.145915] },
+      "properties": {
+        "id": "raman-science-centre-nagpur-maharashtra-228fa1",
+        "name": "Raman Science Centre",
+        "city": "Nagpur",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/Raman_Science_Centre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [74.233344, 16.718735] },
+      "properties": {
+        "id": "new-palace-kolhapur-maharashtra-33fac7",
+        "name": "New Palace",
+        "city": "Kolhapur",
+        "state": "Maharashtra",
+        "wiki": "https://en.wikipedia.org/wiki/New_Palace,_Kolhapur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [92.715758, 23.788137] },
+      "properties": {
+        "id": "mizoram-state-museum-aizawl-mizoram-675467",
+        "name": "Mizoram State Museum",
+        "city": "Aizawl",
+        "state": "Mizoram",
+        "wiki": "https://en.wikipedia.org/wiki/Mizoram_State_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.219262, 28.611811] },
+      "properties": {
+        "id": "national-museum-new-delhi-delhi-964213",
+        "name": "National Museum",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/National_Museum,_New_Delhi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.18464, 28.538457] },
+      "properties": {
+        "id": "sanskriti-kendra-museum-new-delhi-delhi-f9874a",
+        "name": "Sanskriti Kendra Museum",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Sanskriti_Museums"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.2453, 28.613243] },
+      "properties": {
+        "id": "national-science-centre-new-delhi-delhi-326ace",
+        "name": "National Science Centre",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/National_Science_Centre,_Delhi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.24232, 28.613551] },
+      "properties": {
+        "id": "national-handicrafts-and-handlooms-museum-pragati-maidan-new-delhi-delhi-b9c523",
+        "name": "National Handicrafts and Handlooms Museum",
+        "city": "Pragati Maidan, New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/National_Handicrafts_and_Handlooms_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.214333, 28.601861] },
+      "properties": {
+        "id": "eternal-gandhi-multimedia-museum-new-delhi-delhi-50ccf1",
+        "name": "Eternal Gandhi Multimedia Museum",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Eternal_Gandhi_Multimedia_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.116944, 28.573889] },
+      "properties": {
+        "id": "indian-air-force-museum-palam-delhi-ad4bbe",
+        "name": "Indian Air Force Museum",
+        "city": "Palam",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Indian_Air_Force_Museum,_Palam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.23156, 28.6268] },
+      "properties": {
+        "id": "national-museum-of-natural-history-new-delhi-delhi-655fff",
+        "name": "National Museum of Natural History",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/National_Museum_of_Natural_History,_New_Delhi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.181389, 28.584722] },
+      "properties": {
+        "id": "national-rail-museum-new-delhi-delhi-df1f48",
+        "name": "National Rail Museum",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/National_Rail_Museum,_New_Delhi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.234399, 28.610083] },
+      "properties": {
+        "id": "national-gallery-of-modern-art-new-delhi-delhi-7963ab",
+        "name": "National Gallery of Modern Art",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/National_Gallery_of_Modern_Art"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.198774, 28.602608] },
+      "properties": {
+        "id": "teen-murti-bhavan-new-delhi-delhi-6f6c9e",
+        "name": "Teen Murti Bhavan",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Teen_Murti_Bhavan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.214333, 28.601861] },
+      "properties": {
+        "id": "gandhi-smriti-new-delhi-delhi-f11c9f",
+        "name": "Gandhi Smriti",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Gandhi_Smriti"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.19874, 28.602603] },
+      "properties": {
+        "id": "nehru-memorial-museum-library-new-delhi-delhi-9635c5",
+        "name": "Nehru Memorial Museum & Library",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Nehru_Memorial_Museum_%26_Library"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.207172, 28.618658] },
+      "properties": {
+        "id": "parliament-museum-new-delhi-delhi-092157",
+        "name": "Parliament Museum",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Parliament_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.245911, 28.638924] },
+      "properties": {
+        "id": "national-gandhi-museum-31bfb9",
+        "name": "National Gandhi Museum",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/National_Gandhi_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.080824, 28.596656] },
+      "properties": {
+        "id": "sulabh-international-museum-of-toilets-new-delhi-delhi-a118c6",
+        "name": "Sulabh International Museum of Toilets",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Sulabh_International_Museum_of_Toilets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.241509, 28.630554] },
+      "properties": {
+        "id": "shankar-s-international-dolls-museum-new-delhi-delhi-d8e035",
+        "name": "Shankar's International Dolls Museum",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Shankar%27s_International_Dolls_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.243445, 28.654494] },
+      "properties": {
+        "id": "red-fort-archaeological-museum-chandini-chowk-delhi-b38233",
+        "name": "Red Fort Archaeological Museum",
+        "city": "Chandini Chowk",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Red_Fort_Archaeological_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.220522, 28.528619] },
+      "properties": {
+        "id": "kiran-nadar-museum-of-art-new-delhi-delhi-9732a3",
+        "name": "Kiran Nadar Museum of Art",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "wiki": "https://en.wikipedia.org/wiki/Kiran_Nadar_Museum_of_Art"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [85.8415, 20.2562] },
+      "properties": {
+        "id": "odisha-state-museum-bhubaneswar-odisha-85da96",
+        "name": "Odisha State Museum",
+        "city": "Bhubaneswar",
+        "state": "Odisha",
+        "wiki": "https://en.wikipedia.org/wiki/Odisha_State_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [85.8415, 20.2562] },
+      "properties": {
+        "id": "tribal-research-institute-museum-bhubaneswar-odisha-2fdc01",
+        "name": "Tribal Research Institute Museum",
+        "city": "Bhubaneswar",
+        "state": "Odisha",
+        "wiki": "https://en.wikipedia.org/wiki/Tribal_Research_Institute_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [85.832058, 20.299625] },
+      "properties": {
+        "id": "regional-museum-of-natural-history-bhubaneswar-odisha-281184",
+        "name": "Regional Museum of Natural History",
+        "city": "Bhubaneswar",
+        "state": "Odisha",
+        "wiki": "https://en.wikipedia.org/wiki/Regional_Museum_of_Natural_History,_Bhubaneswar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [79.834944, 11.934543] },
+      "properties": {
+        "id": "pondicherry-museum-white-town-pondicherry-37ca40",
+        "name": "Pondicherry Museum",
+        "city": "White Town",
+        "state": "Pondicherry",
+        "wiki": "https://en.wikipedia.org/wiki/Pondicherry_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.5025, 31.231944] },
+      "properties": {
+        "id": "virasat-e-khalsa-chandigarh-punjab-718847",
+        "name": "Virasat-e-Khalsa",
+        "city": "Chandigarh",
+        "state": "Punjab",
+        "wiki": "https://en.wikipedia.org/wiki/Virasat-e-Khalsa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.395756, 30.312132] },
+      "properties": {
+        "id": "netaji-subhas-national-institute-of-sports-patiala-punjab-7c2c46",
+        "name": "Netaji Subhas National Institute of Sports",
+        "city": "Patiala",
+        "state": "Punjab",
+        "wiki": "https://en.wikipedia.org/wiki/Netaji_Subhas_National_Institute_of_Sports"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.401185, 30.790249] },
+      "properties": {
+        "id": "sanghol-museum-sanghol-punjab-af92e1",
+        "name": "Sanghol Museum",
+        "city": "Sanghol",
+        "state": "Punjab",
+        "wiki": "https://en.wikipedia.org/wiki/Sanghol_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [74.8787, 31.625843] },
+      "properties": {
+        "id": "partition-museum-amritsar-punjab-92b015",
+        "name": "Partition Museum",
+        "city": "Amritsar",
+        "state": "Punjab",
+        "wiki": "https://en.wikipedia.org/wiki/Partition_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [74.860311, 31.627058] },
+      "properties": {
+        "id": "gobindgarh-fort-amritsar-punjab-883868",
+        "name": "Gobindgarh Fort",
+        "city": "Amritsar",
+        "state": "Punjab",
+        "wiki": "https://en.wikipedia.org/wiki/Gobindgarh_Fort"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [75.809177, 26.87642] },
+      "properties": {
+        "id": "jawahar-kala-kendra-jaipur-rajasthan-8c5b53",
+        "name": "Jawahar Kala Kendra",
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "wiki": "https://en.wikipedia.org/wiki/Jawahar_Kala_Kendra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [75.81953, 26.91179] },
+      "properties": {
+        "id": "albert-hall-museum-jaipur-rajasthan-cddcab",
+        "name": "Albert Hall Museum",
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "wiki": "https://en.wikipedia.org/wiki/Albert_Hall_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [75.8236, 26.9257] },
+      "properties": {
+        "id": "jaipur-city-palace-jaipur-rajasthan-cf2032",
+        "name": "Jaipur City Palace",
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "wiki": "https://en.wikipedia.org/wiki/City_Palace,_Jaipur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.683, 24.576] },
+      "properties": {
+        "id": "udaipur-city-palace-udaipur-rajasthan-630305",
+        "name": "Udaipur City Palace",
+        "city": "Udaipur",
+        "state": "Rajasthan",
+        "wiki": "https://en.wikipedia.org/wiki/City_Palace,_Udaipur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.046944, 26.280833] },
+      "properties": {
+        "id": "umaid-bhawan-palace-jodhpur-rajasthan-915602",
+        "name": "Umaid Bhawan Palace",
+        "city": "Jodhpur",
+        "state": "Rajasthan",
+        "wiki": "https://en.wikipedia.org/wiki/Umaid_Bhawan_Palace"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [71.026641, 26.94125] },
+      "properties": {
+        "id": "jaisalmer-war-museum-thaiyat-rajasthan-69e525",
+        "name": "Jaisalmer War Museum",
+        "city": "Thaiyat",
+        "state": "Rajasthan",
+        "wiki": "https://en.wikipedia.org/wiki/Jaisalmer_War_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.694513, 24.575699] },
+      "properties": {
+        "id": "vintage-and-classic-car-museum-udaipur-rajasthan-8652c7",
+        "name": "Vintage and Classic Car Museum",
+        "city": "Udaipur",
+        "state": "Rajasthan",
+        "wiki": "https://en.wikipedia.org/wiki/Vintage_and_Classic_Car_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.502569, 26.017331] },
+      "properties": {
+        "id": "rajiv-gandhi-regional-museum-of-natural-history-sawai-madhopur-rajasthan-6acc66",
+        "name": "Rajiv Gandhi Regional Museum of Natural History",
+        "city": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "wiki": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_Regional_Museum_of_Natural_History"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.0323, 26.2918] },
+      "properties": {
+        "id": "sardar-government-museum-jodhpur-rajasthan-9c607b",
+        "name": "Sardar Government Museum",
+        "city": "Jodhpur",
+        "state": "Rajasthan",
+        "wiki": "https://en.wikipedia.org/wiki/Sardar_Government_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.6047, 27.3159] },
+      "properties": {
+        "id": "namgyal-institute-of-tibetology-gangtok-sikkim-138b21",
+        "name": "Namgyal Institute of Tibetology",
+        "city": "Gangtok",
+        "state": "Sikkim",
+        "wiki": "https://en.wikipedia.org/wiki/Namgyal_Institute_of_Tibetology"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80.2075, 13.100278] },
+      "properties": {
+        "id": "chennai-rail-museum-chennai-tamil-nadu-1f1d37",
+        "name": "Chennai Rail Museum",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Chennai_Rail_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80.257289, 13.07065] },
+      "properties": {
+        "id": "government-museum-chennai-tamil-nadu-23dac3",
+        "name": "Government Museum",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Government_Museum,_Chennai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80.280278, 13.049167] },
+      "properties": {
+        "id": "vivekanandar-illam-chennai-tamil-nadu-569761",
+        "name": "Vivekanandar Illam",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Vivekanandar_Illam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.138593, 9.929923] },
+      "properties": {
+        "id": "gandhi-memorial-museum-madurai-tamil-nadu-e93503",
+        "name": "Gandhi Memorial Museum",
+        "city": "Madurai",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Gandhi_Memorial_Museum,_Madurai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [76.945833, 11.013611] },
+      "properties": {
+        "id": "gass-forest-museum-coimbatore-tamil-nadu-cbb7cf",
+        "name": "Gass Forest Museum",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Gass_Forest_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [79.136111, 10.791389] },
+      "properties": {
+        "id": "saraswathi-mahal-library-thanjavur-tamil-nadu-3bc3ee",
+        "name": "Saraswathi Mahal Library",
+        "city": "Thanjavur",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Saraswathi_Mahal_Library#Some_of_the_rare_books_and_manuscripts"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.08224, 10.959308] },
+      "properties": {
+        "id": "karur-government-museum-karur-tamil-nadu-0eeff0",
+        "name": "Karur Government Museum",
+        "city": "Karur",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Government_Museum,_Karur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.799667, 10.389013] },
+      "properties": {
+        "id": "pudukkottai-government-museum-pudukkottai-tamil-nadu-ec0d20",
+        "name": "Pudukkottai Government Museum",
+        "city": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Government_Museum,_Pudukkottai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.6958, 10.825] },
+      "properties": {
+        "id": "tiruchirappalli-government-museum-tiruchirappalli-tamil-nadu-694c40",
+        "name": "Tiruchirappalli Government Museum",
+        "city": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Government_Museum,_Tiruchirappalli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.6858, 10.7967] },
+      "properties": {
+        "id": "railway-heritage-centre-tiruchirappalli-tamil-nadu-5724a5",
+        "name": "Railway Heritage Centre",
+        "city": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Railway_Heritage_Centre,_Tiruchirappalli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.71758, 11.351286] },
+      "properties": {
+        "id": "mahakavi-bharathi-memorial-library-erode-tamil-nadu-a991a8",
+        "name": "Mahakavi Bharathi Memorial Library",
+        "city": "Erode",
+        "state": "Tamil Nadu",
+        "wiki": "https://en.wikipedia.org/wiki/Mahakavi_Bharathi_Memorial_Library#Collections"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.134898, 15.87764] },
+      "properties": {
+        "id": "alampur-museum-mahbubnagar-telangana-db65e6",
+        "name": "Alampur Museum",
+        "city": "Mahbubnagar",
+        "state": "Telangana",
+        "wiki": "https://en.wikipedia.org/wiki/Alampur_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.470647, 17.403347] },
+      "properties": {
+        "id": "birla-science-museum-hyderabad-telangana-2682c3",
+        "name": "Birla Science Museum",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "wiki": "https://en.wikipedia.org/wiki/Birla_Science_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.485384, 17.406391] },
+      "properties": {
+        "id": "jagdish-and-kamla-mittal-museum-of-indian-art-hyderabad-telangana-fcd982",
+        "name": "Jagdish and Kamla Mittal Museum of Indian Art",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "wiki": "https://en.wikipedia.org/wiki/Jagdish_and_Kamla_Mittal_Museum_of_Indian_Art"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.482103, 17.365073] },
+      "properties": {
+        "id": "nizam-museum-hyderabad-telangana-5a10ee",
+        "name": "Nizam Museum",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "wiki": "https://en.wikipedia.org/wiki/Nizam_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.4, 17.38] },
+      "properties": {
+        "id": "golkonda-fort-hyderabad-telangana-616baf",
+        "name": "Golkonda Fort",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "wiki": "https://en.wikipedia.org/wiki/Golkonda#The_Fort"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.480347, 17.371426] },
+      "properties": {
+        "id": "salar-jung-museum-hyderabad-telangana-156551",
+        "name": "Salar Jung Museum",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "wiki": "https://en.wikipedia.org/wiki/Salar_Jung_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.486671, 17.385044] },
+      "properties": {
+        "id": "telangana-state-archaeology-museum-hyderabad-telangana-d654a2",
+        "name": "Telangana State Archaeology Museum",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "wiki": "https://en.wikipedia.org/wiki/Telangana_State_Archaeology_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [79.588481, 17.990961] },
+      "properties": {
+        "id": "warangal-museum-warangal-telangana-fb9876",
+        "name": "Warangal Museum",
+        "city": "Warangal",
+        "state": "Telangana",
+        "wiki": "https://en.wikipedia.org/wiki/Warangal_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [91.1657, 23.501] },
+      "properties": {
+        "id": "ujjayanta-palace-agartala-tripura-e1a75f",
+        "name": "Ujjayanta Palace",
+        "city": "Agartala",
+        "state": "Tripura",
+        "wiki": "https://en.wikipedia.org/wiki/Ujjayanta_Palace"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.9994, 30.3439] },
+      "properties": {
+        "id": "forest-research-institute-dehradun-uttarakhand-9807bc",
+        "name": "Forest Research Institute",
+        "city": "Dehradun",
+        "state": "Uttarakhand",
+        "wiki": "https://en.wikipedia.org/wiki/Forest_Research_Institute_(India)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80.955026, 26.845345] },
+      "properties": {
+        "id": "lucknow-state-museum-lucknow-uttar-pradesh-a3c618",
+        "name": "Lucknow State Museum",
+        "city": "Lucknow",
+        "state": "Uttar Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/State_Museum_Lucknow"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [81.8462, 25.4551] },
+      "properties": {
+        "id": "prayagraj-museum-prayagraj-uttar-pradesh-0ddd0a",
+        "name": "Prayagraj Museum",
+        "city": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Prayagraj_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80.3622, 26.4668] },
+      "properties": {
+        "id": "kanpur-sangrahalaya-kanpur-uttar-pradesh-53697f",
+        "name": "Kanpur Sangrahalaya",
+        "city": "Kanpur",
+        "state": "Uttar Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Kanpur_Sangrahalaya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.6806, 27.4928] },
+      "properties": {
+        "id": "mathura-government-museum-mathura-uttar-pradesh-e3851c",
+        "name": "Mathura Government Museum",
+        "city": "Mathura",
+        "state": "Uttar Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Government_Museum,_Mathura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [83.023081, 25.379601] },
+      "properties": {
+        "id": "sarnath-museum-varanasi-uttar-pradesh-a0ab00",
+        "name": "Sarnath Museum",
+        "city": "Varanasi",
+        "state": "Uttar Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Sarnath_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.311784, 28.568057] },
+      "properties": {
+        "id": "rashtriya-dalit-prerna-sthal-and-green-garden-noida-uttar-pradesh-9dc134",
+        "name": "Rashtriya Dalit Prerna Sthal and Green Garden",
+        "city": "Noida",
+        "state": "Uttar Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Rashtriya_Dalit_Prerna_Sthal_and_Green_Garden"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.087586, 27.905717] },
+      "properties": {
+        "id": "ibn-sina-academy-of-medieval-medicine-and-sciences-aligarh-uttar-pradesh-11ab19",
+        "name": "Ibn Sina Academy of Medieval Medicine and Sciences",
+        "city": "Aligarh",
+        "state": "Uttar Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Ibn_Sina_Academy_of_Medieval_Medicine_and_Sciences"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [81.860599, 25.460097] },
+      "properties": {
+        "id": "swaraj-bhavan-prayagraj-telangana-1af24f",
+        "name": "Swaraj Bhavan",
+        "city": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "wiki": "https://en.wikipedia.org/wiki/Swaraj_Bhavan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.350833, 22.558056] },
+      "properties": {
+        "id": "indian-museum-kolkata-west-bengal-456b2c",
+        "name": "Indian Museum",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Indian_Museum,_Kolkata"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.3425, 22.5449] },
+      "properties": {
+        "id": "victoria-memorial-kolkata-west-bengal-971c3c",
+        "name": "Victoria Memorial",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Victoria_Memorial,_Kolkata"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.361944, 22.576389] },
+      "properties": {
+        "id": "asutosh-museum-of-indian-art-kolkata-west-bengal-843770",
+        "name": "Asutosh Museum of Indian Art",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Asutosh_Museum_of_Indian_Art"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.317971, 22.499396] },
+      "properties": {
+        "id": "state-archaeological-museum-kolkata-west-bengal-e43311",
+        "name": "State Archaeological Museum",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/State_Archaeological_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.311371, 22.480296] },
+      "properties": {
+        "id": "sabarna-sangrahashala-kolkata-west-bengal-376279",
+        "name": "Sabarna Sangrahashala",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Sabarna_Sangrahashala"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.3665, 22.5255] },
+      "properties": {
+        "id": "kolkata-museum-of-modern-art-kolkata-west-bengal-b424fc",
+        "name": "Kolkata Museum of Modern Art",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Kolkata_Museum_of_Modern_Art"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.303596, 22.455266] },
+      "properties": {
+        "id": "gurusaday-museum-kolkata-west-bengal-d6d930",
+        "name": "Gurusaday Museum",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Gurusaday_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.360143, 22.582378] },
+      "properties": {
+        "id": "marble-palace-kolkata-west-bengal-0bd0df",
+        "name": "Marble Palace",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Marble_Palace_(Kolkata)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.3592, 22.585] },
+      "properties": {
+        "id": "jorasanko-thakur-bari-kolkata-west-bengal-f4b313",
+        "name": "Jorasanko Thakur Bari",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Jorasanko_Thakur_Bari"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.345366, 22.542951] },
+      "properties": {
+        "id": "academy-of-fine-arts-kolkata-west-bengal-228bac",
+        "name": "Academy of Fine Arts",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Academy_of_Fine_Arts,_Kolkata"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.146275, 24.996922] },
+      "properties": {
+        "id": "malda-museum-malda-west-bengal-8dfa7b",
+        "name": "Malda Museum",
+        "city": "Malda",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Malda_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.359201, 22.584943] },
+      "properties": {
+        "id": "rabindra-museum-kolkata-west-bengal-0566dc",
+        "name": "Rabindra Museum",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Rabindra_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.2687, 24.1864] },
+      "properties": {
+        "id": "hazarduari-palace-nizamat-kila-murshidabad-west-bengal-fe26d9",
+        "name": "Hazarduari Palace / Nizamat Kila",
+        "city": "Murshidabad",
+        "state": "West Bengal",
+        "wiki": "https://en.wikipedia.org/wiki/Hazarduari_Palace"
+      }
+    }
+  ]
+}
